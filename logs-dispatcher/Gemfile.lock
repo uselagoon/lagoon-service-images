@@ -55,6 +55,8 @@ GEM
     fluent-mixin-config-placeholders (0.4.0)
       fluentd
       uuidtools (>= 2.1.5)
+    fluent-plugin-azure-logs-ingestion (0.1.2)
+      fluentd (>= 1.13.0, < 2)
     fluent-plugin-cloudwatch-logs (0.15.0)
       aws-sdk-cloudwatchlogs (~> 1.0)
       fluentd (>= 1.8.0)
@@ -192,6 +194,7 @@ PLATFORMS
   x86_64-linux-musl
 
 DEPENDENCIES
+  fluent-plugin-azure-logs-ingestion (= 0.1.2)
   fluent-plugin-cloudwatch-logs (= 0.15.0)
   fluent-plugin-datadog (= 0.15.0)
   fluent-plugin-kinesis (= 3.7.0)
