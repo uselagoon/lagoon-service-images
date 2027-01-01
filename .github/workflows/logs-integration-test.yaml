@@ -67,7 +67,7 @@ jobs:
           tags: lagoon/logs-concentrator:test
       - 
         name: Set up Homebrew
-        uses: Homebrew/actions/setup-homebrew@8f7ee6bcc045d8ec1a9177445a0ace186f166508 # main
+        uses: Homebrew/actions/setup-homebrew@9f1ac993836e1b79f3870fb1073857d669a65d74 # main
       - 
         name: Install homebrew packages
         env:
